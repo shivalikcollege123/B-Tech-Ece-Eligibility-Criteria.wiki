@@ -6,7 +6,7 @@ COURSES OFFERED
 * [B.Tech ME](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/mechanical-engineering/b-tech-mechanical-engineering/)
 * [Polytechnic – ME](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/mechanical-engineering/diploma-polytechnic-mechanical-engineering-2/)
 * [Diploma / Polytechnic – Civil Engineering](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/civil-engineering/diploma-polytechnic-civil-engineering/)
- OTHER QUICK LINKS
+*  OTHER QUICK LINKS
 * [AffilIation & Approvals](https://shivalikcollege.edu.in/about-us/affiliation-approvals/)
 * [Admission Process](https://shivalikcollege.edu.in/admission-process/)
 * [Fee Structure](https://shivalikcollege.edu.in/admissions/fee-structure/)
@@ -14,7 +14,7 @@ COURSES OFFERED
 * [Fee Calculator](https://shivalikcollege.edu.in/admissions/fee-calculator/)
 * [Careers Form](https://shivalikcollege.edu.in/careers-form/)
 * [General Grievance Redressal Committee](https://shivalikcollege.edu.in/general-grievance-redressal-committee/)
- CONTACT US
+ * CONTACT US
 * Shimla Bypass Rd, Shiniwala, P.O, Sherpur, Dehradun, Uttarakhand 248197
 
 * Tel : [0135 2693401](tel:0135 2693401) ,[ 0135 2693402](tel: 0135 2693402)
